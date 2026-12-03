@@ -1,0 +1,11 @@
+CustomerID,Gender,Tenure,MonthlyCharges,Contract,Churn
+101,Male,12,50,Month-to-month,Yes
+102,Female,24,70,One year,No
+103,Male,3,90,Month-to-month,Yes
+104,Female,36,60,Two year,No
+105,Male,6,85,Month-to-month,Yes
+106,Female,48,45,Two year,No
+107,Male,10,75,One year,No
+108,Female,2,95,Month-to-month,Yes
+109,Male,30,55,Two year,No
+110,Female,18,65,One year,Yes
